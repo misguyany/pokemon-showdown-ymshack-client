@@ -157,9 +157,9 @@ const root = '//' + routes.root;
 	<script cachebust-only src="//play.pokemonshowdown.com/data/aliases.js" async></script>
 
 	<script es3 src="/src/utils.tsx"></script>
-	<script cachebust-only src="//play.pokemonshowdown.com/src/miniedit.ts"></script>
-	<script cachebust-only src="//play.pokemonshowdown.com/src/sticky-panes.tsx"></script>
-	<script cachebust-only src="//play.pokemonshowdown.com/src/battle-team-editor.tsx"></script>
+	<script cachebust-only src="//play.pokemonshowdown.com/js/miniedit.js"></script>
+	<script cachebust-only src="//play.pokemonshowdown.com/js/sticky-panes.js"></script>
+	<script cachebust-only src="//play.pokemonshowdown.com/js/battle-team-editor.js"></script>
 	{!(import.meta.env.DEV && import.meta.env.PUBLIC_TEAMS_LOCAL_API) &&
 		<script is:inline>Net.defaultRoute = location.protocol + '//' + Config.routes.teams;</script>
 	}
