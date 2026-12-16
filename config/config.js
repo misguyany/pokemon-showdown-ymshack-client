@@ -1,6 +1,6 @@
 /** @type {import('../play.pokemonshowdown.com/src/client-main').PSConfig} */
 var Config = Config || {};
-
+// This is where server stuff is for hosting. REMEMBER FOR WHEN BELL SCHNOLL WANTS TO HOST!
 /* version */ Config.version = "0";
 
 Config.bannedHosts = ['cool.jit.su', 'pokeball-nixonserver.rhcloud.com'];
