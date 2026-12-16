@@ -146,7 +146,7 @@ const root = '//' + routes.root;
 	<script cachebust-only nomodule src="//play.pokemonshowdown.com/js/lib/ps-polyfill.js"></script>
 	<script cachebust-only src="//play.pokemonshowdown.com/js/lib/preact.min.js"></script>
 	<script cachebust-only src="//play.pokemonshowdown.com/config/config.js"></script>
-	<script cachebust-only src="//play.pokemonshowdown.com/js/battledata.js"></script>
+	<script cachebust-only src="//play.pokemonshowdown.com/src/battledata.ts"></script>
 
 	<script cachebust-only src="//play.pokemonshowdown.com/data/pokedex.js"></script>
 	<script cachebust-only src="//play.pokemonshowdown.com/data/moves.js"></script>
@@ -157,9 +157,9 @@ const root = '//' + routes.root;
 	<script cachebust-only src="//play.pokemonshowdown.com/data/aliases.js" async></script>
 
 	<script es3 src="/src/utils.tsx"></script>
-	<script cachebust-only src="//play.pokemonshowdown.com/js/miniedit.js"></script>
-	<script cachebust-only src="//play.pokemonshowdown.com/js/sticky-panes.js"></script>
-	<script cachebust-only src="//play.pokemonshowdown.com/js/battle-team-editor.js"></script>
+	<script cachebust-only src="//play.pokemonshowdown.com/src/miniedit.ts"></script>
+	<script cachebust-only src="//play.pokemonshowdown.com/src/sticky-panes.tsx"></script>
+	<script cachebust-only src="//play.pokemonshowdown.com/src/battle-team-editor.tsx"></script>
 	{!(import.meta.env.DEV && import.meta.env.PUBLIC_TEAMS_LOCAL_API) &&
 		<script is:inline>Net.defaultRoute = location.protocol + '//' + Config.routes.teams;</script>
 	}
